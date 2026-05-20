@@ -1,0 +1,24 @@
+---
+- name: System configuration block
+  block:
+    - name: Render system info file from template
+      ansible.builtin.template:
+        src: info.j2
+        dest: "{{ system_info_dest }}"
+        mode: "{{ system_info_mode }}"
+
+      notify: Restart demo service
+
+    - name: Simulate failure
+      ansible.builtin.fail:
+        msg: "This task is intentionally failing"
+
+  rescue:
+    - name: Recovery action
+      ansible.builtin.debug:
+        msg: "Recovering from failure on {{ inventory_hostname }}"
+
+  always:
+    - name: Cleanup
+      ansible.builtin.debug:
+        msg: "Cleanup completed on {{ inventory_hostname }}"

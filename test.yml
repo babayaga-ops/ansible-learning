@@ -1,0 +1,7 @@
+---
+- name: Configure container nodes
+  hosts: local
+  gather_facts: true
+
+  roles:
+    - system_info

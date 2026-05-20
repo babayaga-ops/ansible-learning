@@ -1,0 +1,31 @@
+---
+ansible-navigator:
+  mode: stdout
+
+  execution-environment:
+    enabled: true
+    container-engine: podman
+    image: localhost/my-ee:1.0
+
+    pull:
+      policy: missing
+
+    volume-mounts:
+      - src: .
+        dest: /work
+        options: Z
+
+    environment-variables:
+      set:
+        ANSIBLE_CONFIG: /work/ansible.cfg
+        ANSIBLE_HOME: /work/.ansible
+        ANSIBLE_LOCAL_TEMP: /work/.ansible/tmp
+
+    container-options:
+      - "--userns=keep-id"
+
+  playbook-artifact:
+    enable: false
+
+  logging:
+    level: warning

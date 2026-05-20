@@ -1,0 +1,25 @@
+---
+version: 3
+
+images:
+  base_image:
+    name: ghcr.io/ansible/community-ansible-dev-tools:latest
+
+build_arg_defaults:
+  ANSIBLE_GALAXY_CLI_COLLECTION_OPTS: "--ignore-certs"
+
+dependencies:
+  galaxy: requirements.yml
+  python: requirements.txt
+
+additional_build_steps:
+  prepend_base:
+    - |
+      RUN printf "[global]\ntrusted-host = pypi.org files.pythonhosted.org pypi.python.org\ndisable-pip-version-check = true\n" > /etc/pip.conf
+
+  append_builder:
+    - |
+      # Corporate network fix: remove any generated bindep package list so final stage won't run dnf
+      RUN rm -f /output/bindep/run.txt && \
+          printf '#!/bin/sh\nexit 0\n' > /output/scripts/install-from-bindep && \
+          chmod +x /output/scripts/install-from-bindep

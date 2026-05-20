@@ -1,0 +1,4 @@
+---
+- name: Restart demo service
+  ansible.builtin.debug:
+    msg: "Demo service restarted on {{ inventory_hostname }}"

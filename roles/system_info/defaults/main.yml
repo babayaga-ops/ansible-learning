@@ -1,0 +1,3 @@
+---
+system_info_dest: /tmp/system-info.txt
+system_info_mode: "0644"

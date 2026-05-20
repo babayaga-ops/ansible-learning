@@ -1,0 +1,32 @@
+2026-05-17T05:51:10.348911+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' Image inspection failed, image assumed to be corrupted or missing
+2026-05-17T05:51:10.349160+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stdout: 
+2026-05-17T05:51:10.349199+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stderr: cannot clone: Operation not permitted
+Error: cannot re-exec process
+
+2026-05-17T05:51:10.376403+00:00 ERROR 'ansible_navigator.image_manager.puller._log_message' Execution environment pull failed
+2026-05-17T06:07:03.869050+00:00 CRITICAL 'ansible_navigator.actions.run_a353._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': 'e238270a-3b8e-4915-a637-9f190af782ca', 'counter': 5, 'stdout': "\x1b[1;35m[WARNING]: Host 'localhost' is using the discovered Python interpreter at '/usr/bin/python3.13', but future installation of another Python interpreter could cause a different interpreter to be discovered. See https://docs.ansible.com/ansible-core/2.20/reference_appendices/interpreter_discovery.html for more information.\x1b[0m", 'start_line': 4, 'end_line': 5, 'runner_ident': 'd7298b51-c05d-409e-864a-922c70a3b7b0', 'created': '2026-05-17T06:07:03.828869+00:00'}
+2026-05-17T06:11:52.139135+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' Image inspection failed, image assumed to be corrupted or missing
+2026-05-17T06:11:52.139701+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stdout: 
+2026-05-17T06:11:52.139775+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stderr: cannot clone: Operation not permitted
+Error: cannot re-exec process
+
+2026-05-17T06:11:52.164125+00:00 ERROR 'ansible_navigator.image_manager.puller._log_message' Execution environment pull failed
+2026-05-17T06:16:35.921274+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' Image inspection failed, image assumed to be corrupted or missing
+2026-05-17T06:16:35.921515+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stdout: 
+2026-05-17T06:16:35.921554+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stderr: cannot clone: Operation not permitted
+Error: cannot re-exec process
+
+2026-05-17T06:16:35.943227+00:00 ERROR 'ansible_navigator.image_manager.puller._log_message' Execution environment pull failed
+2026-05-17T06:17:14.099843+00:00 CRITICAL 'ansible_navigator.actions.run_3c30._handle_message' Unhandled message from runner queue, discarded: {'event': 'verbose', 'uuid': '6d7a9647-5bd3-4ca2-982b-ea93074cac73', 'counter': 5, 'stdout': "\x1b[1;35m[WARNING]: Host 'localhost' is using the discovered Python interpreter at '/usr/bin/python3.13', but future installation of another Python interpreter could cause a different interpreter to be discovered. See https://docs.ansible.com/ansible-core/2.20/reference_appendices/interpreter_discovery.html for more information.\x1b[0m", 'start_line': 4, 'end_line': 5, 'runner_ident': '037dfe5d-416b-4403-8d16-97aa068c7d05', 'created': '2026-05-17T06:17:14.095700+00:00'}
+2026-05-17T06:17:28.362185+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' Image inspection failed, image assumed to be corrupted or missing
+2026-05-17T06:17:28.362507+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stdout: 
+2026-05-17T06:17:28.362546+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stderr: cannot clone: Operation not permitted
+Error: cannot re-exec process
+
+2026-05-17T06:17:28.383263+00:00 ERROR 'ansible_navigator.image_manager.puller._log_message' Execution environment pull failed
+2026-05-17T06:18:56.862032+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' Image inspection failed, image assumed to be corrupted or missing
+2026-05-17T06:18:56.862283+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stdout: 
+2026-05-17T06:18:56.862319+00:00 WARNING 'ansible_navigator.image_manager.puller._log_message' stderr: cannot clone: Operation not permitted
+Error: cannot re-exec process
+
+2026-05-17T06:18:56.883665+00:00 ERROR 'ansible_navigator.image_manager.puller._log_message' Execution environment pull failed

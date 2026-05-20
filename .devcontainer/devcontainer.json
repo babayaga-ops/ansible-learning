@@ -1,0 +1,12 @@
+{
+  "name": "Ansible Dev Container",
+  "image": "ghcr.io/ansible/community-ansible-dev-tools:latest",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "redhat.ansible"
+      ]
+    }
+  },
+  "remoteUser": "root"
+}
